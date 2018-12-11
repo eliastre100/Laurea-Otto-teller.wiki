@@ -30,3 +30,11 @@ gradle eclipe
 ```
 
 which generate an eclipse project then open it within your IDE
+
+# Initial database setup
+
+The repository contain a database.sql file to import inside your database.
+
+You also need to update the database connection properties in the utils/DatabaseProvider.java file.
+
+Then you can create as many account in your database (the password aren't encrypted) and use them later on with the application
